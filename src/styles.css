@@ -1,0 +1,114 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  background: #0b0f19;   /* black-blue */
+  color: #ffffff;
+}
+
+/* CENTER CONTAINER */
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD BOX */
+.card {
+  background: #111827;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.3);
+  border: 1px solid #1f2937;
+}
+
+/* TITLE */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3b82f6;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px #3b82f6;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2563eb;
+  box-shadow: 0 0 10px #3b82f6;
+}
+
+/* ERROR TEXT */
+.error {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* LINK TEXT */
+.link {
+  text-align: center;
+  margin-top: 10px;
+  color: #93c5fd;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* DASHBOARD */
+.dashboard {
+  padding: 40px;
+}
+
+.dashboard h1 {
+  color: #3b82f6;
+}
+
+.logout-btn {
+  background: #ef4444;
+  margin-top: 20px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

@@ -1,0 +1,13 @@
+{
+  "users": [
+    
+    {
+      "id": "OMFRMHh0wLM",
+      "fullName": "Roufiya",
+      "email": "roufiya@gmail.com",
+      "password": "cm91Zml5YSMxMjM0",
+      "createdAt": "2026-04-21T00:52:51.646Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
